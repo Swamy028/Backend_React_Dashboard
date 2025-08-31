@@ -1,0 +1,400 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto Condensed", sans-serif;
+}
+.navSection{
+
+  background-color: orangered;
+  height: 80px;
+  display:flex;
+  align-items: center;
+  justify-content: space-between;
+  padding:0px 25px;
+  font-size: large;
+  
+}
+.company,.userAuth{
+  
+}
+.sideBar{
+  border: 1px solid green;
+ padding-top: 10px;
+  width: 100%;
+  max-width: 15%;
+  height: 89vh;
+  background-color: lightgray;
+
+}
+.sideBar ul{
+  
+  padding-left: 20px;
+  
+}
+.sideBar ul li{
+  list-style:none;
+  margin-bottom: 20px;
+  font-weight: 500;
+  font-size: medium;
+  cursor: pointer;
+}
+
+.collectionSection{
+  display: flex;
+}
+
+/* loginsection */
+.loginSection{
+  /* flex:1; */
+  
+  width: 100%;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ justify-content: center;
+}
+.registerSection{
+  width: 100%;
+   display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+}
+.authForm{
+  border: 1px solid gray;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 50%;
+  margin-top: -250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 1;
+}
+.authForm label{
+  width: 100%;
+  max-width: 55%;
+}
+.authForm input{
+  width: 100%;
+  max-width: 55%;
+  height: 1.4rem;
+}
+
+/* firm section addfirm*/
+.firmSection{
+  width: 100%;
+  display:flex;
+  flex-direction: column;
+  justify-content:center;
+  align-items: center;
+  border: 1px solid red;
+}
+.tableForm{
+  border: 1px solid rgb(151, 142, 142);
+  border-radius: 20px;
+  width: 100%;
+  max-width: 50%;
+  margin-top: -5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 1;
+}
+.tableForm input{
+  width: 100%;
+  max-width: 55%;
+  height: 1.4rem;
+}
+.tableForm label{
+  width: 100%;
+  max-width: 55%;
+}
+/* Custom checkbox styling inside AddFirm form */
+.tableForm .checkboxGroup {
+  /* display: flex;
+  gap: 20px; 
+  width: 100%;
+  max-width: 55%;
+  margin: 10px 0; */
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  max-width: 55%;
+  margin: 10px 0;
+}
+
+.tableForm .checkboxGroup label {
+  /* display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-weight: 500;
+  position: relative;
+  padding-left: 30px; */
+   display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;  /* ✅ keeps "Non-Veg" in one line */
+  cursor: pointer;
+  font-weight: 500;
+  position: relative;
+  padding-left: 30px;
+}
+
+/* Hide default checkbox */
+.tableForm .checkboxGroup input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid orangered;
+  border-radius: 4px;
+  outline: none;
+  cursor: pointer;
+  margin-right: 8px;
+  transition: all 0.3s ease;
+  position: absolute;
+  left: 0;
+}
+
+/* Checked style */
+.tableForm .checkboxGroup input[type="checkbox"]:checked {
+  background-color: orangered;
+  border-color: orangered;
+}
+
+/* Checkmark effect */
+.tableForm .checkboxGroup input[type="checkbox"]:checked::after {
+  content: "✔";
+  font-size: 12px;
+  color: white;
+  display: block;
+  text-align: center;
+  line-height: 16px;
+}
+/* Region layout: 2 per row */
+.tableForm .checkboxGroupRow {
+  width: 100%;
+  max-width: 55%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* space between rows */
+  margin: 10px 0;
+}
+
+.tableForm .checkboxRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* Checkbox + label styling */
+.tableForm .checkboxRow label {
+  /* display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-weight: 500;
+  position: relative;
+  padding-left: 28px;
+  font-size: 15px;
+  color: #333; */
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;              /* space between checkbox and text */
+  white-space: nowrap;   /* ✅ keeps "North-Indian" and "South-Indian" in one line */
+  cursor: pointer;
+  font-weight: 500;
+  position: relative;
+  padding-left: 28px;
+  font-size: 15px;
+  color: #333;
+}
+
+/* Hide default look */
+.tableForm .checkboxRow input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid orangered;
+  border-radius: 5px;
+  background-color: white;
+  outline: none;
+  cursor: pointer;
+  margin-right: 8px;
+  position: absolute;
+  left: 0;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.tableForm .checkboxRow input[type="checkbox"]:hover {
+  border-color: darkorange;
+  box-shadow: 0 0 4px rgba(255, 69, 0, 0.5);
+}
+
+/* Checked style */
+.tableForm .checkboxRow input[type="checkbox"]:checked {
+  background-color: orangered;
+  border-color: orangered;
+}
+
+/* Checkmark */
+.tableForm .checkboxRow input[type="checkbox"]:checked::after {
+  content: "✔";
+  font-size: 13px;
+  font-weight: bold;
+  color: white;
+  display: block;
+  text-align: center;
+  line-height: 16px;
+}
+
+/* Box styling for checkbox groups */
+.checkboxGroupBox {
+  width: 100%;
+  max-width: 54%;
+  border: 1px solid rgb(223, 217, 215);
+  border-radius: 12px;
+  padding: 12px 6px;
+  
+  background: #fff8f3;
+  box-shadow: 0 2px 6px rgba(255, 69, 0, 0.2);
+}
+
+.checkboxGroupBox h4 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: orangered;
+  text-align: left;
+}
+
+.product-table {
+  width: 80vw;
+  margin-top: 20px;
+  margin-left: 20px;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Header row */
+.product-table th {
+  background: #4a90e2;
+  color: white;
+  text-align: left;
+  padding: 12px;
+  font-weight: 600;
+}
+
+/* Body rows */
+.product-table td {
+  border-bottom: 1px solid #ddd;
+  padding: 12px;
+}
+
+/* Zebra striping */
+.product-table tbody tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.product-table tbody tr:nth-child(odd) {
+  background: #ffffff;
+}
+
+/* Hover effect */
+.product-table tbody tr:hover {
+  background: #e8f4ff;
+  transition: 0.3s;
+}
+
+/* Delete button */
+.delete-btn {
+  background: #ff4d4f;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.delete-btn:hover {
+  background: #e60000;
+}
+
+
+
+
+.notfound-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f9fafb, #e5e7eb);
+  text-align: center;
+  padding: 20px;
+  color: #333;
+}
+
+.notfound-image {
+  width: 250px;
+  margin-bottom: 20px;
+  animation: bounce 2s infinite;
+}
+
+.notfound-title {
+  font-size: 4rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.notfound-subtitle {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.notfound-text {
+  max-width: 500px;
+  margin-bottom: 25px;
+  color: #666;
+}
+
+.notfound-button {
+  background: #2563eb;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+  border: none;
+}
+
+.notfound-button:hover {
+  background: #1e40af;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
