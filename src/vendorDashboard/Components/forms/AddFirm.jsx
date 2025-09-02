@@ -41,7 +41,7 @@ const AddFirm = () => {
 
         localStorage.setItem('firmId',data.firmId);
         localStorage.setItem('firmName',data.firmName);
-        window.location.reload();
+        //window.location.reload();
 
         alert('firm added successfully')
         setFirmName("");
